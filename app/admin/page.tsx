@@ -2373,7 +2373,7 @@ export default function AdminDashboardPage() {
                 <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
 
                     {/* Ventas */}
-                    <div className="relative overflow-hidden rounded-[26px] bg-gradient-to-br from-[var(--color-secondary)] via-[var(--color-primary)] to-[var(--color-primary-hover)] p-5 text-white shadow-xl shadow-[var(--color-secondary)]/20">
+                    <div className="relative overflow-hidden rounded-[26px] bg-gradient-to-br from-[var(--color-secondary)] via-[var(--color-primary)] to-[var(--color-primary-hover)] p-5 text-white shadow-xl shadow-[var(--color-secondary)]/20 transition hover:-translate-y-0.5 hover:shadow-2xl">
 
                         <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-[var(--color-surface)]/10 blur-2xl" />
 
@@ -2454,7 +2454,7 @@ export default function AdminDashboardPage() {
                                 </p>
                             </div>
 
-                            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--color-primary)]/10 text-xl transition group-hover:scale-105">
+                            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--color-primary)]/10 text-xl">
                                 🧾
                             </span>
 
